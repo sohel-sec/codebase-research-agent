@@ -1,0 +1,16 @@
+.env
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+.tox/
+.mypy_cache/
+.pytest_cache/
+htmlcov/
+*.sqlite3
+/tmp/repo_cache/
+postgres_data/
